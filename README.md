@@ -1,4 +1,4 @@
-# 🌐 LinguaAI — Language Translation Tool
+# 🌐 QUTARSHAI — Language Translation Tool
 **CodeAlpha AI Internship · Task 1 · By Ayan Ansari**
 
 ---
